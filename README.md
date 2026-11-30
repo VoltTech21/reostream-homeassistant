@@ -9,7 +9,8 @@ Docker image there instead).
 
 ## Install
 
-1. **Settings > Add-ons > Add-on Store**, then the three dots at the top right > **Repositories**.
+1. **Settings > Apps > Install app** to open the App store (before Home Assistant 2026.2:
+   **Settings > Add-ons > Add-on Store**), then the three dots at the top right > **Repositories**.
 2. Add `https://github.com/VoltTech21/reostream-homeassistant` and close the dialog.
 3. Find **reostream** in the store, install it and start it.
 4. Turn on **Show in sidebar**, or use **Open Web UI**.
