@@ -19,3 +19,5 @@ The add-on's Documentation tab has the rest.
 
 The add-on's version is always the reostream release it runs. Issues go to the main
 repository: <https://github.com/VoltTech21/reostream/issues>.
+
+reostream is free and always will be. If it saved you some headaches, you can [buy me a coffee](https://buymeacoffee.com/volttech21).
