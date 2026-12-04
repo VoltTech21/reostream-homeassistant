@@ -3,6 +3,16 @@
 Each version of the add-on is the reostream release of the same version. The full notes
 for every release are at <https://github.com/VoltTech21/reostream/releases>.
 
+## 0.2.21
+
+The floodlight button, Home Assistant's floodlight and each camera's health now follow
+what the camera is doing, without a refresh. Talk from the page works in Firefox ESR and
+sounds the same in every browser. A battery camera kept always on serves its main and sub
+streams to Frigate like a wired camera. Talk recordings can be deleted, the Logs page can
+show US dates, and a note after each update lists what is new.
+
+Notes: <https://github.com/VoltTech21/reostream/releases/tag/v0.2.21>
+
 ## 0.2.20
 
 A battery camera on a power adapter can be kept streaming around the clock with a switch
